@@ -47,7 +47,7 @@ Requisitos
     • Maven 3.8 o superior
     • Windows 10 u 11 (la ruta de datos y el instalador están pensados para Windows)
 Cómo ejecutarlo
-git clone https://github.com/flaviocoello-ui/Marketsoft.git
+git clone https://github.com/Josueaeiou/Marketsoft_nrus.git
 cd Marketsoft
 
 # Compilar y generar el jar único
